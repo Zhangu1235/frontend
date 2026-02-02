@@ -1,3 +1,4 @@
 check for git version command: git --version
 initialize the git: git init
-add the files : git add.(cmd and spacebar is to open terminal)
+add the files : git add .(cmd and spacebar is to open terminal)
+commit: git commit -m "first commit" (can put any name)
