@@ -1,0 +1,36 @@
+.externalCSS {
+    background-color: rgb(9, 2, 2);
+}
+/* SELECTORS */
+/*Universal Selector */
+* {
+    background-color: blanchedalmond;
+    font-weight: bold;
+    text-align: center;
+}
+/*Element Selector */
+h4{
+    color:rgb(9, 75, 75);
+}
+/*class selector */
+.classSelector{
+    color: rgb(205, 50, 205);
+}
+/*id selector */
+#id1{
+    color:brown
+}
+/*grouping selector */
+h3,h4,h5{
+    color: rgb(46, 11, 46);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/*attribute selector */
+input[type="text"]{
+    background-color: lightblue;
+    font-size: 20px;
+}
+/*pseudo-class selector */
+a:hover{
+    color: red;
+}

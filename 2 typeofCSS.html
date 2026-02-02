@@ -1,0 +1,36 @@
+<!--three types of cs are there - inline, internal and external css-->
+<!-- Inline css - the css which we write within the HTML tags using the style attribute -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of CSS</title>
+
+    <!-- Internal CSS -->
+    <style>
+        p {
+            color: green;
+            font-size: 18px;
+        }
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- External CSS -->
+     <p>This is for internal css</p>
+    <link rel="stylesheet" type="text/css" href="external.css">
+</head>
+<body>
+    <h1 style="color:blue; text-align:center;">Welcome to Inline CSS</h1>
+    <h4>This is for SELECTOR</h4>
+    <p id = "id1">This is for ID selector</p>
+    <h3>this is for group selector</h3>
+    <h4>This is for grouping selector</h4>
+    <h5>This is for grouping</h5>
+    <input type="text" placeholder="This is for attribute type"><br><br>
+    <a href = "https://www.google.com/" class="highlight">This is for class selector</a>
+</body>
+</html>
